@@ -1,5 +1,5 @@
-   User-agent: *
-   Allow: /
-   Disallow: /axis360-email-signature.html
+User-agent: *
+Allow: /
+Disallow: /axis360-email-signature.html
 
-   Sitemap: https://www.axis360surveying.co.uk/sitemap.xml
+Sitemap: https://www.axis360surveying.co.uk/sitemap.xml
